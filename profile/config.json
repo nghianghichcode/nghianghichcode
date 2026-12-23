@@ -1,0 +1,103 @@
+{
+  "username": "nghianghichcode",
+  "name": "XOAN",
+  "role": "Developer building web and mobile projects",
+  "location": "Vietnam",
+  "photo": "profile/avatar.jpg",
+  "about": [
+    {
+      "message": "build: work on web and mobile projects",
+      "date": "today"
+    },
+    {
+      "message": "learn: practice Java web development",
+      "date": "this week"
+    },
+    {
+      "message": "ship: improve personal projects",
+      "date": "last month"
+    },
+    {
+      "message": "init: join GitHub",
+      "date": "2024-01-08"
+    }
+  ],
+  "stack": [
+    "Java",
+    "JavaScript",
+    "HTML5",
+    "CSS3",
+    "Python",
+    "Node.js",
+    "Git",
+    "GitHub",
+    "React",
+    "FastAPI",
+    "Apache Tomcat",
+    "Linux",
+    "OpenCV",
+    "Maven",
+    "SQL Server",
+    "VS Code"
+  ],
+  "projects": [
+    {
+      "name": "command-lab",
+      "link": "https://github.com/nghianghichcode/command-lab",
+      "description": "An interactive command terminal prototype.",
+      "language": "Python",
+      "tags": ["terminal", "prototype"]
+    },
+    {
+      "name": "ai-quiz",
+      "link": "https://github.com/nghianghichcode/ai-quiz",
+      "description": "A JavaScript project for AI quizzes.",
+      "language": "JavaScript",
+      "tags": ["AI", "quiz"]
+    },
+    {
+      "name": "webtimviec",
+      "link": "https://github.com/nghianghichcode/webtimviec",
+      "description": "A web project for finding jobs.",
+      "language": "JavaScript",
+      "tags": ["web", "job search"]
+    },
+    {
+      "name": "xoanlocket",
+      "link": "https://github.com/nghianghichcode/xoanlocket",
+      "description": "A TypeScript project for Locket.",
+      "language": "TypeScript",
+      "tags": ["Locket", "mobile"]
+    }
+  ],
+  "links": {
+    "Instagram": "",
+    "GitHub": "https://github.com/nghianghichcode",
+    "LinkedIn": "",
+    "Email": ""
+  },
+  "photoCrop": {
+    "left": 178,
+    "top": 184,
+    "width": 128,
+    "height": 128
+  },
+  "photoBackgroundMaxLuma": 0.36,
+  "photoForeground": [
+    [0.2, 0.49],
+    [0.28, 0.33],
+    [0.38, 0.26],
+    [0.58, 0.25],
+    [0.7, 0.31],
+    [0.73, 0.45],
+    [0.71, 0.58],
+    [0.81, 0.74],
+    [0.78, 0.86],
+    [0.6, 0.91],
+    [0.49, 0.83],
+    [0.46, 0.65],
+    [0.35, 0.64],
+    [0.29, 0.61],
+    [0.22, 0.55]
+  ]
+}

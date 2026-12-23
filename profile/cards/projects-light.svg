@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="85" viewBox="0 0 1280 85" role="img"><title>Selected projects</title><style>
+@font-face{font-family:JB;src:url(data:font/woff2;base64,d09GMgABAAAAAAVEABAAAAAAChQAAATrAAEAAAAAAAAAAAAAAAAAAAAAAAAAAAAAGigbHhwoBmA/U1RBVF4AZBEICogshw8LIAABNgIkAzwEIAWEPgcgDAcbQQijooxMAsn++sAmMl2HvSpCi2TJMsIOSJvr1qsbh5svgFmfvRTMa1E0I579fif1CAOBI0FVY9mzd48BZOGiGYRLRVkgYyKjCGUUOiRN/PN69X8yz8mCzhC5wRjZAfigP9O+7b7VykVLtWCn7vPwdnv/7ohP8uYt0JYdUNgWeCKRRM1D/ZlwgNj/AO2w3XTrlJj+KQ/pswD2P1Nh2ZCa/8tpcwmsCRwtsjC6u9q/bYvG0r2oKAwD2yBrAAYSLaBeYBEFwHFm1VXp9QHKiL97QgRiAYDxxIgXICFhEhVLBKJyLcHWBrsfLvOAfwEIRJXbIWBenThS3TqMAGRO+zKkaQKw24YAWs+bNRAHBRgiNsqys2UBYJtC3frz9yUWX0+1hWDPxYJ1+x4UukAkzECqc6CU4BoudjFg5ExVsQSk3IyLHLFIBAABByy8psFewJ6rNAB9+OJwloHOl53XBUg05hwo5JNTVtXUTW/YDKuhXeTmPOOJrXaPeTQBJVgHJMBwBPm214F2QD+IXRglcxhLVypdGTTlZ8QvREcSkuPn4mfqUmJTuqP5eoPomzhbbBB5MMEG+w1x5kB0EPyeoG9ZwIa+vly5MAb7PAAt7yZBSItgBxwgKOI8juGHfQUBfzLJNamHvwIYUiXPqvNUwD8cUByWcyANn/fiw9KGh1EdA1Ae1JdxvkCAAGIPag2MBZcdi+3jAUISGALvd+Df3IKUnPznK8RjnyDOxsE6oInEOv74jfLhon/m+pj0rYXYoqAQF/QBqNyjrOW1v7fpl1vkFXOeVESGeYXVwBiMOsXRCfowvWKdcVcsGmkwIUTJThnCvJzSatSUQnxMoo8yq+YZV82qVUSyIiDRaZEsjh6mZbG0iE50coIQv0UplRqO1j+i5xiNklJt8oJQJweEbC3+XCJT87Eei35qCrv9LP89X5qYMnjM2w6lgdM/rDdwShViqIcpxMAhlJRI44aHKWksKUEPiRiVCsrGm2F10r+z/GW2696ltxHF6XWIQ8sXwP+Gb6Bnad1bP1OXUtdaObgmNG3vcuRf700aNoJrr3jhMDohksbR/bQ01tpo8MXQA0gaL0AuDULU/dTBr1HTgCgIp2+Ed9ZrZn3pauI5w9GpW6RkfMGHrv+nokKFGr9KgQDRPwGNnXBpeomK2Hl7KF+NrfPzSM+qVRRHxWEh5caojY+iowOZemvz168thHvYaTZaY+74jitheZqP/L+/I/lpZ+O+ly1EeNhtM9uTwTQUTU4bxzzhfeIJ/okff2QM2oe9cPi6Z3nFu77uXVn25IOgcxEExW+cB/Rn2qkQsNkPjhhJjNa/hp17BJwczj4OcHK8//Sp+j+0sLsGQQZA+FdB3yCG9FcwBMwmmVCG4GEx7zURcKwQOupoyKEVnwTAHQIJZoTNC9oFzv+5GKMctQiw7uPOkVw/cky8XY5T736OVyvPCchmZwdV25AQxEoH3oaBOAnEij5zIjjo0VCTUmfRlVJVkhGSU1JQ1GWV00VrSymp63BoqGs45pVT0FOV0haU09ZR4t61RuyEmIhI37U2KFhr1FgsDSuaxnvzU+ce6xkNTTe0c0RiBcK9b43/DZ3rIuZlbm0NZTkZ3WVIT1dRQ1sK7NmEsLypQ41EKiix6T1pJzJ170V66JfMN7zvnI1u/0MMkNTl+P/8BA==) format('woff2');unicode-range:U+53,U+65,U+6c,U+63,U+74,U+64,U+20,U+70,U+72,U+6f,U+6a,U+73}
+text{font-family:JB,monospace}
+.pop,.drop,.flip,.branch,.sweep,.noise,.highlight{
+  transform-box:fill-box;transform-origin:center;
+  animation:pop 12s infinite both;animation-delay:var(--d,0s)
+}
+.drop{animation-name:drop}.flip{animation-name:flip}.branch{animation-name:branch;transform-origin:top}
+.sweep{animation-name:sweep}.noise{animation-name:noise}.highlight{animation-name:highlight}
+@keyframes pop{0%,4%,98%,100%{opacity:0;transform:scale(.18)}13%,87%{opacity:1;transform:scale(1)}}
+@keyframes drop{0%,4%,98%,100%{opacity:0;transform:translateY(-24px)}14%,87%{opacity:1;transform:translateY(0)}}
+@keyframes flip{0%,4%,98%,100%{opacity:0;transform:scaleX(.05)}14%,87%{opacity:1;transform:scaleX(1)}}
+@keyframes branch{0%,4%,98%,100%{opacity:0;transform:scaleY(0)}16%,87%{opacity:1;transform:scaleY(1)}}
+@keyframes sweep{0%,4%,98%,100%{opacity:0}12%,87%{opacity:1}}
+@keyframes noise{0%,5%,100%{opacity:1}22%,87%{opacity:0}}
+@keyframes highlight{0%,15%,38%,100%{opacity:0}24%{opacity:.72}}
+.highlight,.noise{opacity:0}
+@media(prefers-reduced-motion:reduce){
+  .pop,.drop,.flip,.branch,.sweep,.noise,.highlight{animation:none!important}
+}
+</style><rect x="1" y="1" width="1278" height="83" rx="4" fill="#FBF3EC" stroke="#EAD3CC" stroke-width="2"/><g class="pop" style="--d:0.000s"><text x="32" y="45" font-size="23" fill="#7A5E5A" >Selected projects</text></g></svg>
